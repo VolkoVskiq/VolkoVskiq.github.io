@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nillow — разработка ботов, автоматизация, доработка сайтов</title>
+  <meta name="description" content="Беру технические задачи: Telegram-боты, перенос и восстановление на VPS, доработка и правка кода, парсинг и автоматизация, интеграции по API. Смотрю материалы, оцениваю реальный объём, довожу до рабочего результата." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo"><span class="logo-mark">&lt;/&gt;</span> Nillow<span class="accent">.dev</span></a>
+      <nav class="nav-links">
+        <a href="#services">Услуги</a>
+        <a href="#demo">Демо</a>
+        <a href="#how">Как работаю</a>
+        <a href="#contact" class="nav-cta">Написать</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="badge">● Открыт для заказов</div>
+      <h1>Технические задачи<br /><span class="accent">под ключ</span>, без воды</h1>
+      <p class="lead">
+        Telegram-боты, перенос и восстановление на VPS, доработка чужого кода,
+        парсинг и автоматизация рутины, интеграции по API. Сначала смотрю материалы
+        и оцениваю реальный объём — потом называю срок и цену.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary">Обсудить задачу</a>
+        <a href="#demo" class="btn btn-ghost">Живое демо ↓</a>
+      </div>
+      <ul class="stack">
+        <li>JavaScript</li>
+        <li>Node.js</li>
+        <li>PHP</li>
+        <li>MySQL</li>
+        <li>Telegram API</li>
+        <li>Linux / VPS</li>
+        <li>Git</li>
+        <li>REST API</li>
+      </ul>
+    </section>
+
+    <section id="services" class="wrap section">
+      <h2 class="section-title">Что делаю</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-ico">🤖</div>
+          <h3>Telegram-боты</h3>
+          <p>Запуск, перенос на новый VPS, восстановление упавших ботов, автозапуск и перезапуск при сбоях.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🛠️</div>
+          <h3>Доработка и правки</h3>
+          <p>Разбираюсь в чужом проекте, нахожу причину проблемы и чиню. Правки без слома рабочего функционала.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🔌</div>
+          <h3>Интеграции по API</h3>
+          <p>Подключение к внешним сервисам, обмен данными, автоматизация запросов и обработка ответов.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🧹</div>
+          <h3>Парсинг и автоматизация</h3>
+          <p>Сбор данных с сайтов, рутинные скрипты, обработка таблиц и выгрузок вместо ручной работы.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🚚</div>
+          <h3>Перенос и восстановление</h3>
+          <p>Миграция сайтов и проектов на новый хостинг/сервер с сохранением логики и данных.</p>
+        </article>
+        <article class="card">
+          <div class="card-ico">🖥️</div>
+          <h3>Настройка серверов</h3>
+          <p>Linux / VPS, работа через SSH, настройка окружения, запуск и поддержание сервисов.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="demo" class="wrap section">
+      <h2 class="section-title">Живое демо</h2>
+      <p class="section-sub">
+        Этот блок прямо сейчас обращается к публичному API и показывает ответ.
+        Маленькая иллюстрация того, как я работаю с данными и интеграциями.
+      </p>
+
+      <div class="demo">
+        <div class="demo-head">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="demo-title">api-demo.js</span>
+        </div>
+        <div class="demo-body">
+          <div class="demo-controls">
+            <button id="btnCat" class="btn btn-primary btn-sm">Случайный факт 🐱</button>
+            <button id="btnNum" class="btn btn-ghost btn-sm">Совет дня 💡</button>
+          </div>
+          <div id="demoOut" class="demo-out">
+            <span class="muted">Нажми кнопку — отправлю запрос к API и покажу ответ.</span>
+          </div>
+          <pre id="demoLog" class="demo-log" aria-live="polite"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="wrap section">
+      <h2 class="section-title">Как я работаю</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-n">01</span>
+          <div>
+            <h3>Смотрю задачу</h3>
+            <p>Изучаю материалы и код до того, как назвать цену. Не обещаю того, чего не видел.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">02</span>
+          <div>
+            <h3>Оцениваю честно</h3>
+            <p>Говорю реальный срок и объём. Если задача больше, чем кажется, — скажу сразу, а не на финише.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">03</span>
+          <div>
+            <h3>Делаю и тестирую</h3>
+            <p>Сначала на тестовом окружении, потом на боевом. Проверяю руками всё, что сдаю.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-n">04</span>
+          <div>
+            <h3>Сдаю с инструкцией</h3>
+            <p>Рабочий результат, исходники и короткая инструкция по управлению. Без «разбирайся сам».</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap section">
+      <div class="contact-box">
+        <h2>Есть задача?</h2>
+        <p>Опиши коротко, что нужно, и приложи материалы — отвечу, берусь или нет, и за какой срок.</p>
+        <div class="contact-actions">
+          <a href="https://t.me/paragras" class="btn btn-primary" target="_blank" rel="noopener">Написать в Telegram</a>
+          <a href="mailto:nillow.sun@yandex.ru" class="btn btn-ghost">Почта</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© <span id="year"></span> Nillow.dev</span>
+    <span class="muted">Собрано на чистом HTML / CSS / JS</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
